@@ -19,16 +19,7 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="bom.cxx" />
-    <ClCompile Include="ChangeOwner.cxx" />
-    <ClCompile Include="CreateFolder.cxx" />
-    <ClCompile Include="createmultiItem.cxx" />
-    <ClCompile Include="dataset.cxx" />
-    <ClCompile Include="DuplicateInAssembly.cxx" />
     <ClCompile Include="Login.cxx" />
-    <ClCompile Include="ObjectCreate.cxx" />
-    <ClCompile Include="PromoteTask.cxx" />
-    <ClCompile Include="query.cxx" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Header.h" />

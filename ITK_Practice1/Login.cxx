@@ -3,26 +3,16 @@
 int ITK_user_main(int 	argc, char** argv)
 {
 	int status = ITK_ok;
-	/*const char* u = ITK_ask_cli_argument("-u=");
+	const char* u = ITK_ask_cli_argument("-u=");
 	const char* p = ITK_ask_cli_argument("-p=");
-	const char* g = ITK_ask_cli_argument("-g=");*/
+	const char* g = ITK_ask_cli_argument("-g=");
 
-	char* ID = ITK_ask_cli_argument("-id=");
 
-	status = ITK_init_module("dcproxy","dcproxy","dba");
+	status = ITK_init_module(u,p,g);
 
 	if (status==ITK_ok)
 	{
-		cout << "Login Success\n";
-		//ObjectCreate();
-		//ChangeOwner();
-		//CreateFolder();
-		//Dataset();
-		//createmultiItem();
-		//query(ID);
-		//bom();
-		//PromoteTask();
-		PrintDuplicateFindNumbers();
+		cout << "Login Success";
 	}
 	else
 	{
